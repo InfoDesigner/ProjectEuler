@@ -9,5 +9,6 @@ wheels/
 # Virtual environments
 .venv
 
-# Scratch file
+# Scratch files
 scratch.py
+scratch.ipynb
